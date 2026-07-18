@@ -26,4 +26,4 @@ In this lab, I stepped into the role of a **Level 1 SOC Analyst** to investigate
 This exercise reinforced the critical importance of **context** in cybersecurity. A technically correct alert (port scanning *did* occur) can still be a false positive when viewed against an organization's internal operational schedule. Documentation and communication between teams are as vital as the technical investigation itself.
 
 ---
-[Back to main Repository](../README.md)
+
